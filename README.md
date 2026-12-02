@@ -30,7 +30,7 @@
 | 原始目录 | `Java/12ShapeAreaExercise` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaShapeAreaExercise`](https://github.com/YuZhangWang/JavaShapeAreaExercise) |
-| 配套博客 | [Shape Area Exercise](https://yuzhang.wang/project-java-shape-area-exercise/) |
+| 配套博客 | [Shape Area Exercise](https://yuzhang.wang/279-java-shape-area-exercise/) |
 
 ## 目录结构
 
@@ -135,7 +135,7 @@ public class Circle extends Shape
 
 ## 相关文章
 
-- 博客文章：[Shape Area Exercise](https://yuzhang.wang/project-java-shape-area-exercise/)
+- 博客文章：[Shape Area Exercise](https://yuzhang.wang/279-java-shape-area-exercise/)
 - GitHub 仓库：[JavaShapeAreaExercise](https://github.com/YuZhangWang/JavaShapeAreaExercise)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
